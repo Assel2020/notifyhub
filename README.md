@@ -1,7 +1,6 @@
 # NotifyHub — Multi-Channel Notification and Messaging Platform
-VIDEOEXAM ссылка
-
-
+####VIDEOEXAM ссылка
+##https://youtu.be/ozi5HdWW6VQ?si=Ix_9mPDwWbpcy63V
 Учебный проект по дисциплине «Паттерны проектирования ПО» (SFT6212).
 Язык: **Python 3.10+**, без внешних зависимостей. Тесты: `python -m unittest discover -s tests -t .`  Демо: `python main.py`
 
